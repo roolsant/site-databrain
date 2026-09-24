@@ -1523,9 +1523,9 @@ const AUDIT_DATA = [
   },
   {
     "id": "restaurante",
-    "name": "Restaurante",
+    "name": "Restaurante (Jeito Caseiro)",
     "razaoSocial": "M S V SILVA (JEITO CASEIRO)",
-    "responsavel": "Edivaldo Ferreira Goncalves",
+    "responsavel": "Solange",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Cozinha Industrial e Refeitório",
     "criticidade": "Regular",
@@ -2000,7 +2000,7 @@ const AUDIT_DATA = [
         ]
       },
       {
-        "dataAuditoria": "24/08/2026",
+        "dataAuditoria": "07/08/2026",
         "scores": {
           "documental": 80,
           "estrutural": 85,
@@ -2011,7 +2011,90 @@ const AUDIT_DATA = [
           "documental": {
             "registro": {
               "status": "conforme",
-              "desc": "Colaboradoras Solange, Elenice e Raquel registradas."
+              "desc": "Colaboradoras Solange, Elenice e Raquel devidamente registradas."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs vigentes e atualizados."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR e PCMSO vigentes."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Treinamento prático de EPI agendado."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI controladas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "Ordens de serviço emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Instalações sanitárias limpas e com materiais de higiene."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Cozinha industrial e refeitório higienizados e organizados."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "Fornecimento de touca, luvas e óculos de segurança regular."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Boas práticas de manipulação e segurança de alimentos atendidas."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Equipe atenta e comprometida com a segurança."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Solange, Elenice e Raquel utilizando touca, luvas e óculos de proteção."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Realizar e formalizar treinamento prático sobre uso e conservação de EPIs com as colaboradoras",
+            "criticidade": "Moderado",
+            "prazo": "15 dias",
+            "status": "Em andamento"
+          },
+          {
+            "acao": "Manter inspeção visual contínua e reposição periódica de EPIs danificados ou desgastados",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "11/08/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Registros regulares."
             },
             "aso": {
               "status": "conforme",
@@ -2022,8 +2105,257 @@ const AUDIT_DATA = [
               "desc": "PGR vigente."
             },
             "treinamentos": {
-              "status": "pendente",
-              "desc": "Necessário formalizar lista de presença do treinamento de uso de EPIs."
+              "status": "conforme",
+              "desc": "Treinamento prático de EPI ministrado por Bruno para todas as colaboradoras (Solange, Elenice, Raquel) com abordagem didática."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI assinadas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Instalações limpas e supridas."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Cozinha e refeitório em conformidade."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "EPIs completos fornecidos."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Conformidade com NR-06 e NR-01."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Excelente participação e questionamento construtivo das funcionárias no treinamento."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Uso exemplar de todos os EPIs necessários."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Realizar e formalizar treinamento prático sobre uso e conservação de EPIs com as colaboradoras",
+            "criticidade": "Moderado",
+            "prazo": "Concluído",
+            "status": "Concluído"
+          },
+          {
+            "acao": "Manter inspeção visual contínua e reposição periódica de EPIs danificados ou desgastados",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/08/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Registros regulares."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs em dia."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR em dia."
+            },
+            "treinamentos": {
+              "status": "conforme",
+              "desc": "Treinamento formalizado."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI assinadas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Sanitários em conformidade."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Refeitório e cozinha limpos."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "EPIs em condições de uso."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Ambiente seguro."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Acompanhamento comportamental positivo."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Uso correto e contínuo de touca, luvas e óculos de proteção."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Realizar e formalizar treinamento prático sobre uso e conservação de EPIs com as colaboradoras",
+            "criticidade": "Moderado",
+            "prazo": "Concluído",
+            "status": "Concluído"
+          },
+          {
+            "acao": "Manter inspeção visual contínua e reposição periódica de EPIs danificados ou desgastados",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "21/08/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Registros regulares."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs em dia."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR em dia."
+            },
+            "treinamentos": {
+              "status": "conforme",
+              "desc": "Treinamentos em dia."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI assinadas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Sanitários limpos."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Refeitório em ordem."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "EPIs disponíveis."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Segurança atendida."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Postura segura mantida."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Uso contínuo de touca, luvas e óculos."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Realizar e formalizar treinamento prático sobre uso e conservação de EPIs com as colaboradoras",
+            "criticidade": "Moderado",
+            "prazo": "Concluído",
+            "status": "Concluído"
+          },
+          {
+            "acao": "Manter inspeção visual contínua e reposição periódica de EPIs danificados ou desgastados",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "24/08/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Colaboradoras registradas e documentação arquivada."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs vigentes."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR vigente."
+            },
+            "treinamentos": {
+              "status": "conforme",
+              "desc": "Treinamento de EPIs realizado e arquivado."
             },
             "fichas_epi": {
               "status": "conforme",
@@ -2031,7 +2363,7 @@ const AUDIT_DATA = [
             },
             "os": {
               "status": "conforme",
-              "desc": "OS emitidas."
+              "desc": "Ordens de serviço emitidas."
             },
             "integracao": {
               "status": "conforme",
@@ -2049,7 +2381,7 @@ const AUDIT_DATA = [
             },
             "epi_fornecimento": {
               "status": "conforme",
-              "desc": "Fornecimento de toucas, luvas e óculos de segurança regular."
+              "desc": "Fornecimento de toucas, luvas e óculos regular."
             },
             "seguranca_geral": {
               "status": "conforme",
@@ -2069,13 +2401,13 @@ const AUDIT_DATA = [
         },
         "planoAcao": [
           {
-            "acao": "Formalizar lista de presença assinada e registro documental do treinamento sobre uso e conservação de EPIs",
+            "acao": "Realizar e formalizar treinamento prático sobre uso e conservação de EPIs com as colaboradoras",
             "criticidade": "Moderado",
-            "prazo": "15 dias",
-            "status": "Em andamento"
+            "prazo": "Concluído",
+            "status": "Concluído"
           },
           {
-            "acao": "Manter inspeção visual periódica e reposição imediata de EPIs danificados ou desgastados",
+            "acao": "Manter inspeção visual contínua e reposição periódica de EPIs danificados ou desgastados",
             "criticidade": "Moderado",
             "prazo": "Contínuo",
             "status": "Adequado"
@@ -2769,6 +3101,89 @@ const AUDIT_DATA = [
         ]
       },
       {
+        "dataAuditoria": "11/08/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 90,
+          "comportamental": 80,
+          "global": 83
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Registros e ASOs regularizados."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs atualizados."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR vigente."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Manter controle de treinamentos periódicos."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI assinadas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Banheiro químico disponível e higienizado."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Área de vivência totalmente regularizada e em conformidade, com assentos/cadeiras adequados."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "EPIs fornecidos e disponíveis."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Sinalização e organização do pátio de carvoaria adequadas."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Equipes ausentes na fazenda no dia da vistoria; controle de presença mantido."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Sem desvios registrados."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Adequação da área de vivência e fornecimento de assentos adequados para os colaboradores",
+            "criticidade": "Moderado",
+            "prazo": "Concluído",
+            "status": "Concluído"
+          },
+          {
+            "acao": "Manter controle de presença e alinhamento das frentes de trabalho com o cronograma de SSMA",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Em andamento"
+          }
+        ]
+      },
+      {
         "dataAuditoria": "27/08/2026",
         "scores": {
           "documental": 80,
@@ -3250,6 +3665,83 @@ const AUDIT_DATA = [
         ]
       },
       {
+        "dataAuditoria": "03/08/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 80,
+          "comportamental": 100,
+          "global": 87
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Registro de colaborador regularizado."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs vigentes."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR atualizado."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Controle de capacitação periódica."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI controladas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Instalações sanitárias de apoio disponíveis."
+            },
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Área de refeição de apoio disponível."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "Fornecimento de EPIs comprovado."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Instalação de cerca no Talhão 541 acompanhada."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Colaborador Amarildo com postura preventiva exemplar."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Uso 100% correto e completo de todos os EPIs necessários."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter conferência diária e fiscalização do uso completo e permanente de EPIs na instalação de cercas",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
         "dataAuditoria": "19/08/2026",
         "scores": {
           "documental": 80,
@@ -3332,7 +3824,7 @@ const AUDIT_DATA = [
     "id": "r2_florestal",
     "name": "R2 Florestal",
     "razaoSocial": "Rogerio Posso Florestal (Pr Florestal",
-    "responsavel": "Edivaldo Ferreira Goncalves",
+    "responsavel": "Rogério Posso",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Silvicultura (Plantio e Tratamento de Mudas)",
     "criticidade": "Regular",
@@ -3873,6 +4365,89 @@ const AUDIT_DATA = [
             "criticidade": "Grave",
             "prazo": "Imediato",
             "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "03/08/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 75,
+          "comportamental": 90,
+          "global": 85
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "conforme",
+              "desc": "Lista de funcionários atualizada e controle de registros."
+            },
+            "aso": {
+              "status": "conforme",
+              "desc": "ASOs vigentes."
+            },
+            "pgr": {
+              "status": "conforme",
+              "desc": "PGR e PCMSO vigentes."
+            },
+            "treinamentos": {
+              "status": "conforme",
+              "desc": "Treinamentos realizados."
+            },
+            "fichas_epi": {
+              "status": "conforme",
+              "desc": "Fichas de EPI assinadas."
+            },
+            "os": {
+              "status": "conforme",
+              "desc": "OS emitidas."
+            },
+            "integracao": {
+              "status": "conforme",
+              "desc": "Integração realizada."
+            }
+          },
+          "estrutural": {
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Banheiro móvel disponível."
+            },
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Área de vivência em processo de transferência e montagem para o Talhão 523."
+            },
+            "epi_fornecimento": {
+              "status": "conforme",
+              "desc": "EPIs essenciais fornecidos (boné árabe, óculos, luvas, botina, perneira)."
+            },
+            "seguranca_geral": {
+              "status": "conforme",
+              "desc": "Frente de trabalho organizada."
+            }
+          },
+          "comportamento": {
+            "comportamento_seguro": {
+              "status": "conforme",
+              "desc": "Equipe atenta às orientações de campo."
+            },
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Colaboradores utilizando EPIs informados."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Concluir a transferência e montagem completa da nova Área de Vivência no Talhão 523",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Em andamento"
+          },
+          {
+            "acao": "Manter fiscalização contínua do uso de óculos de proteção e garantir pausas regulares de hidratação térmica",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
           }
         ]
       },

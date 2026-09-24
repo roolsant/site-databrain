@@ -478,20 +478,35 @@ function renderStrategicAnalysis() {
     </div>
   `;
 
-  const evolutionList = CONTRACTORS.map(c => {
-const firstScore = c.visitas[0].scores.global;
-    const lastScore = c.visitas[c.visitas.length - 1].scores.global;
-    const diff = lastScore - firstScore;
-    const visits = c.visitas.length;
-    return { c_obj: c, name: c.name, diff, firstScore, lastScore, visits };
-  }).sort((a,b) => b.diff - a.diff);
+  // Dynamic determination of the last two evaluated months
+  const allMonthsSet = new Set();
+  CONTRACTORS.forEach(c => {
+    c.visitas.forEach(v => {
+      allMonthsSet.add(getMonthFromDate(v.dataAuditoria));
+    });
+  });
+  const allMonths = Array.from(allMonthsSet).sort((a, b) => a - b);
+  
+  const monthFullNames = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
 
-  // Monthly Grouped Bar Chart for Global Evolution
+  const prevMonthNum = allMonths.length >= 2 ? allMonths[allMonths.length - 2] : (allMonths[0] || 7);
+  const currMonthNum = allMonths.length >= 1 ? allMonths[allMonths.length - 1] : 8;
+
+  const prevMonthName = monthFullNames[prevMonthNum - 1];
+  const currMonthName = monthFullNames[currMonthNum - 1];
+
+  // Helper to get latest visit of a specific month for a company
+  function getLatestVisitForMonth(comp, mNum) {
+    const visits = comp.visitas.filter(v => getMonthFromDate(v.dataAuditoria) === mNum);
+    return visits.length > 0 ? visits[visits.length - 1] : null;
+  }
+
+  // Monthly Grouped Bar Chart for Global Evolution (Julho vs Agosto)
   let barChartHtml = `
     <div class="dashboard-card chart-box" style="margin-bottom: 32px;">
       <div class="card-header">
         <h2>Evolução Global - Comparativo das Empresas (Mensal)</h2>
-        <span class="sub-title">Desempenho da Última Visita de Maio vs Última Visita de Junho</span>
+        <span class="sub-title">Desempenho da Última Visita de ${prevMonthName} vs Última Visita de ${currMonthName}</span>
       </div>
       <div class="bar-chart-container" style="padding: 20px;">
         <svg viewBox="0 0 800 250" class="line-svg-chart" width="100%" style="max-height: 300px; overflow: visible;">
@@ -507,45 +522,48 @@ const firstScore = c.visitas[0].scores.global;
 
   let legendHtml = `
     <div class="chart-legend" style="flex-wrap: wrap; justify-content: center; margin-top: 15px; gap: 15px;">
-      <span class="legend-item" style="font-size: 11px;"><span class="legend-color" style="background:#1b2c59; width:12px; height:12px; border-radius:3px;"></span> Maio/26</span>
-      <span class="legend-item" style="font-size: 11px;"><span class="legend-color" style="background:#177542; width:12px; height:12px; border-radius:3px;"></span> Junho/26</span>
+      <span class="legend-item" style="font-size: 11px;"><span class="legend-color" style="background:#1b2c59; width:12px; height:12px; border-radius:3px;"></span> ${prevMonthName}/26</span>
+      <span class="legend-item" style="font-size: 11px;"><span class="legend-color" style="background:#177542; width:12px; height:12px; border-radius:3px;"></span> ${currMonthName}/26</span>
     </div>
   `;
 
   const numCompanies = CONTRACTORS.length;
   const groupWidth = 700 / numCompanies;
-  
-  const monthNames = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+
+  const evolutionList = CONTRACTORS.map(c => {
+    const prevV = getLatestVisitForMonth(c, prevMonthNum);
+    const currV = getLatestVisitForMonth(c, currMonthNum) || c.visitas[c.visitas.length - 1];
+    const prevScore = prevV ? prevV.scores.global : (c.visitas[0] ? c.visitas[0].scores.global : currV.scores.global);
+    const currScore = currV.scores.global;
+    const diff = currScore - prevScore;
+    const visitsCount = c.visitas.length;
+    return {
+      c_obj: c,
+      name: c.name,
+      razaoSocial: c.razaoSocial,
+      prevScore,
+      currScore,
+      diff,
+      visitsCount,
+      criticidade: c.criticidade
+    };
+  }).sort((a, b) => {
+    if (b.currScore !== a.currScore) return b.currScore - a.currScore;
+    return b.diff - a.diff;
+  });
 
   CONTRACTORS.forEach((c, idx) => {
-    // Group by month
-    let visitsByMonth = {};
-    c.visitas.forEach(v => {
-      let m = getMonthFromDate(v.dataAuditoria);
-      if(!visitsByMonth[m]) visitsByMonth[m] = [];
-      visitsByMonth[m].push(v);
-    });
+    const prevV = getLatestVisitForMonth(c, prevMonthNum);
+    const currV = getLatestVisitForMonth(c, currMonthNum) || c.visitas[c.visitas.length - 1];
     
-    let monthlyData = [];
-    let colors = ['#1b2c59', '#177542', '#d4a359', '#d9534f'];
-    
-    // Sort months
-    let months = Object.keys(visitsByMonth).map(Number).sort((a,b) => a - b);
-    // Take only the last 2 months for the chart
-    months = months.slice(-2);
-    
-    months.forEach((m, i) => {
-      let visits = visitsByMonth[m];
-      monthlyData.push({
-        label: monthNames[m - 1],
-        score: visits[visits.length - 1].scores.global,
-        color: colors[i % colors.length]
-      });
-    });
+    const prevScore = prevV ? prevV.scores.global : (c.visitas[0] ? c.visitas[0].scores.global : currV.scores.global);
+    const currScore = currV.scores.global;
+    const diff = currScore - prevScore;
 
-    if (monthlyData.length === 0) {
-      monthlyData.push({ label: 'Última', score: c.visitas[c.visitas.length-1].scores.global, color: '#d4a359' });
-    }
+    const monthlyData = [
+      { label: prevMonthName, score: prevScore, color: '#1b2c59' },
+      { label: currMonthName, score: currScore, color: '#177542' }
+    ];
 
     const groupX = 70 + (idx * groupWidth);
     
@@ -553,8 +571,8 @@ const firstScore = c.visitas[0].scores.global;
     let compName = c.name.split(' ')[0];
     barChartHtml += `<text x="${groupX + groupWidth/2}" y="220" class="chart-label-text" font-size="11px" text-anchor="middle" font-weight="bold">${compName}</text>`;
     
-    const barW = Math.min(28, (groupWidth - 15) / monthlyData.length);
-    const totalBarsW = monthlyData.length * barW;
+    const barW = Math.min(26, (groupWidth - 14) / 2);
+    const totalBarsW = 2 * barW;
     const startBarX = groupX + (groupWidth - totalBarsW) / 2;
 
     monthlyData.forEach((md, m_idx) => {
@@ -566,8 +584,7 @@ const firstScore = c.visitas[0].scores.global;
       barChartHtml += `<rect x="${barX}" y="${barY}" width="${barW - 2}" height="${barH}" fill="${md.color}" rx="2" class="chart-rect" style="animation-delay: ${animDelay}s" />`;
       barChartHtml += `<text x="${barX + (barW-2)/2}" y="${barY - 6}" font-size="11px" font-weight="bold" fill="${md.color}" text-anchor="middle" class="chart-text-anim" style="animation-delay: ${animDelay + 0.3}s">${md.score}%</text>`;
       
-      if (m_idx === 1 && monthlyData.length === 2) {
-         const diff = md.score - monthlyData[0].score;
+      if (m_idx === 1) {
          let badgeColor = "#d4a359";
          let diffStr = `→ (0%)`;
          if (diff > 0) { badgeColor = "#177542"; diffStr = `↑ (+${diff}%)`; }
@@ -594,68 +611,57 @@ const firstScore = c.visitas[0].scores.global;
     </div>
   `;
 
-  let thVisits = "";
-  for(let v=0; v<maxVisits; v++) {
-    thVisits += `<th>Nota ${v+1}ª Visita</th>`;
-  }
-
   let html = topChartsHtml + barChartHtml + `
     <div class="dashboard-card ranking-box" style="margin-bottom: 32px;">
       <div class="card-header">
-        <h2>Ranking de Evolução Global (Eficácia de Gestão)</h2>
-        <span class="sub-title">Comparação de desempenho histórico</span>
+        <h2>Ranking de Desempenho e Eficácia de SSMA</h2>
+        <span class="sub-title">Classificação consolidada por Saúde Global Atual (${currMonthName}/26) e comparativo com ${prevMonthName}/26</span>
       </div>
       <div class="responsive-table-wrapper">
         <table class="comparative-table">
           <thead>
             <tr>
-              <th>Posição</th>
+              <th style="width: 80px; text-align: center;">Posição</th>
               <th>Empresa</th>
-              <th>Status de Auditoria</th>
-              ${thVisits}
-              <th>Taxa de Melhoria</th>
+              <th style="text-align: center;">Nota ${prevMonthName}/26</th>
+              <th style="text-align: center;">Nota ${currMonthName}/26</th>
+              <th style="text-align: center;">Variação Mensal</th>
+              <th style="text-align: center;">Auditorias Realizadas</th>
+              <th style="text-align: center;">Status Atual</th>
             </tr>
           </thead>
           <tbody>
   `;
 
   evolutionList.forEach((e, i) => {
-    let diffLabel = `<span style="color:#6b7280; font-weight:bold;">0% (Neutra)</span>`;
-    if(e.diff > 0) diffLabel = `<span style="color:#177542; font-weight:bold;">+${e.diff}% (Evoluiu)</span>`;
-    else if (e.diff < 0) diffLabel = `<span style="color:#d9534f; font-weight:bold;">${e.diff}% (Caiu)</span>`;
+    let diffLabel = `<span style="color:#6b7280; font-weight:bold;">→ 0% (Estável)</span>`;
+    if (e.diff > 0) diffLabel = `<span style="color:#177542; font-weight:bold;">↑ +${e.diff}% (Evoluiu)</span>`;
+    else if (e.diff < 0) diffLabel = `<span style="color:#d9534f; font-weight:bold;">↓ ${e.diff}% (Atenção)</span>`;
     
-    let status = e.visits > 1 ? `<span class="badge-pill bg-ok">${e.visits} Visitas Realizadas</span>` : `<span class="badge-pill bg-moderado">Apenas 1 Visita</span>`;
-
-    let tdVisits = "";
-    for(let v=0; v<maxVisits; v++) {
-      if(v < e.c_obj.visitas.length) {
-        let sc = e.c_obj.visitas[v].scores.global;
-        let diffIndicator = "";
-        if (v > 0) {
-           let prev = e.c_obj.visitas[v-1].scores.global;
-           let diff = sc - prev;
-           if (diff > 0) diffIndicator = `<div style="color:#177542; font-size:11px; margin-top:2px; display:inline-block; font-weight:bold;">↑ (+${diff}%)</div>`;
-           else if (diff < 0) diffIndicator = `<div style="color:#d9534f; font-size:11px; margin-top:2px; display:inline-block; font-weight:bold;">↓ (${diff}%)</div>`;
-           else diffIndicator = `<div style="color:#d4a359; font-size:11px; margin-top:2px; display:inline-block; font-weight:bold;">→ (0%)</div>`;
-        }
-        tdVisits += `<td>${sc}% ${diffIndicator}</td>`;
-      } else {
-        tdVisits += `<td style="color:#aaa; vertical-align: middle;">-</td>`;
-      }
-    }
+    let criticBadge = `<span class="badge-pill bg-critico">Crítico</span>`;
+    if (e.currScore >= 80) criticBadge = `<span class="badge-pill bg-ok">Regular</span>`;
+    else if (e.currScore >= 60) criticBadge = `<span class="badge-pill bg-moderado">Moderado</span>`;
+    else if (e.currScore >= 40) criticBadge = `<span class="badge-pill bg-grave">Grave</span>`;
 
     let medal = "";
     if (i === 0) medal = "🥇 ";
     else if (i === 1) medal = "🥈 ";
     else if (i === 2) medal = "🥉 ";
 
+    const originalIdx = CONTRACTORS.findIndex(item => item.id === e.c_obj.id);
+
     html += `
-      <tr>
-        <td style="font-weight:bold; font-size:16px;">${medal}#${i+1}</td>
-        <td><strong>${e.name}</strong></td>
-        <td>${status}</td>
-        ${tdVisits}
-        <td>${diffLabel}</td>
+      <tr style="cursor: pointer;" onclick="selectCompany(${originalIdx})">
+        <td style="font-weight:bold; font-size:15px; text-align: center;">${medal}#${i+1}</td>
+        <td>
+          <strong>${e.name}</strong><br>
+          <small class="text-muted">${e.razaoSocial}</small>
+        </td>
+        <td style="text-align: center; font-weight: 600; color: #1b2c59;">${e.prevScore}%</td>
+        <td style="text-align: center; font-weight: bold; font-size: 15px; color: #177542;">${e.currScore}%</td>
+        <td style="text-align: center;">${diffLabel}</td>
+        <td style="text-align: center;"><span class="badge-pill bg-ok">${e.visitsCount} Visitas Realizadas</span></td>
+        <td style="text-align: center;">${criticBadge}</td>
       </tr>
     `;
   });
