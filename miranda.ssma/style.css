@@ -1916,3 +1916,94 @@ button, select {
     margin-bottom: 8px !important;
   }
 }
+
+
+/* ===== Tela: tabelas legíveis (evolução, matriz de plano de ação e ranking) ===== */
+@media screen {
+  .company-charts-row > * { min-width: 0; }
+  .company-charts-row.many-visits { grid-template-columns: minmax(0, 1fr); }
+
+  /* Tabelas de evolução e matriz */
+  .action-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    color: var(--neutral-dark, #1f2937);
+  }
+  .action-table th,
+  .action-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border-color, #e5e7eb);
+    vertical-align: middle;
+  }
+  .action-table th {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--neutral-medium, #6b7280);
+    text-align: center;
+    line-height: 1.3;
+    white-space: normal;
+  }
+
+  /* Evolução de critérios por visita */
+  .chart-box .action-table th:first-child,
+  .chart-box .action-table td:first-child {
+    text-align: left;
+    white-space: nowrap;
+    min-width: 150px;
+    padding-right: 12px;
+  }
+  .chart-box .action-table th:not(:first-child),
+  .chart-box .action-table td:not(:first-child) {
+    min-width: 58px;
+    padding-left: 4px;
+    padding-right: 4px;
+    text-align: center;
+  }
+  .chart-box .action-table td strong { font-size: 0.95rem; }
+  .chart-box .action-table td span[style*="font-size:11px"] {
+    display: block;
+    margin: 2px 0 0 0 !important;
+    font-size: 0.7rem !important;
+    white-space: nowrap;
+  }
+  .chart-box .action-table th small { font-weight: 600; white-space: nowrap; }
+
+  /* Matriz de Plano de Ação */
+  .action-plan-box .action-table th:first-child,
+  .action-plan-box .action-table td:first-child {
+    text-align: left;
+    min-width: 300px;
+    max-width: 520px;
+    white-space: normal;
+    line-height: 1.4;
+    padding-right: 20px;
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: #fff;
+  }
+  .action-plan-box .action-table th:nth-child(2),
+  .action-plan-box .action-table td:nth-child(2) {
+    min-width: 96px;
+    white-space: nowrap;
+    text-align: center;
+  }
+  .action-plan-box .action-table th:nth-child(n+3),
+  .action-plan-box .action-table td:nth-child(n+3) {
+    min-width: 104px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .action-plan-box .action-table td strong { font-size: 0.8rem; }
+  .action-table .badge-pill { white-space: nowrap; font-size: 0.7rem; }
+
+  /* Ranking e quadro comparativo */
+  .comparative-table { font-size: 0.85rem; }
+  .comparative-table th, .comparative-table td { padding: 12px 14px; }
+  .comparative-table th { font-size: 0.72rem; }
+  .comparative-table .badge-pill { white-space: nowrap; }
+  .ranking-box .comparative-table td:nth-child(2) { min-width: 180px; }
+  .ranking-box .comparative-table td:nth-child(5) { min-width: 170px; }
+  .ranking-box .comparative-table th, .ranking-box .comparative-table td { padding-left: 8px; padding-right: 8px; }
+}

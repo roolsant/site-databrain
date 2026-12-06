@@ -928,7 +928,7 @@ function buildCompanyHtml(company, isFazenda) {
       </div>
     </div>
 
-    <div class="company-charts-row">
+    <div class="company-charts-row${company.visitas.length > 8 ? ' many-visits' : ''}">
       <!-- Evolution Chart -->
       <div class="dashboard-card chart-box">
         <div class="card-header">
