@@ -1858,3 +1858,61 @@ button, select {
     page-break-inside: avoid;
   }
 }
+
+/* Relatório completo (PDF): sem espaços em branco entre páginas */
+@media print {
+  body.printing-full .dashboard-main-grid,
+  body.printing-full .dashboard-charts-column {
+    display: block !important;
+  }
+  body.printing-full .dashboard-main-grid > *,
+  body.printing-full .dashboard-charts-column > * {
+    margin-bottom: 16px !important;
+  }
+}
+
+@media print {
+  /* Visão Geral: ranking cabe na mesma página do gráfico */
+  body.printing-full .ranking-box .ranking-svg-chart,
+  body.printing-full .ranking-box svg {
+    max-height: 175px !important;
+  }
+  /* Quadro comparativo mais compacto para dividir página com a criticidade */
+  body.printing-full .table-box .comparative-table th,
+  body.printing-full .table-box .comparative-table td {
+    padding: 4px 8px !important;
+  }
+  /* Raio-X: 5 colunas (2 linhas) em vez de 3 colunas (3 linhas) */
+  body.printing-full .raiox-grid {
+    grid-template-columns: repeat(5, 1fr) !important;
+    gap: 10px !important;
+  }
+}
+
+@media print {
+  body.printing-full .table-box .comparative-table th,
+  body.printing-full .table-box .comparative-table td {
+    padding: 2px 8px !important;
+  }
+  body.printing-full .alerts-box {
+    padding: 8px 12px !important;
+  }
+  body.printing-full .criticality-overview {
+    gap: 6px !important;
+  }
+  /* Análise Estratégica: ranking mais compacto */
+  body.printing-full #strategic-analysis-render .ranking-box .comparative-table th,
+  body.printing-full #strategic-analysis-render .ranking-box .comparative-table td {
+    padding: 3px 8px !important;
+  }
+}
+
+@media print {
+  body.printing-full #strategic-analysis-render .ranking-box .comparative-table th,
+  body.printing-full #strategic-analysis-render .ranking-box .comparative-table td {
+    padding: 2px 8px !important;
+  }
+  body.printing-full #strategic-analysis-render .dashboard-card {
+    margin-bottom: 8px !important;
+  }
+}

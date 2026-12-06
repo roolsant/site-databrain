@@ -1222,11 +1222,11 @@ function renderHelpPage() {
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
         </div>
         <h3>2. O Cálculo da Nota Global</h3>
-        <p>A <strong>Nota de cada Pilar</strong> é calculada com base no preenchimento do checklist pelo auditor em campo, utilizando a seguinte fórmula matemática (aplicada de forma padronizada às visitas a partir de Out/2026; nas visitas anteriores (até Ago/2026), as notas por pilar foram atribuídas manualmente por avaliação qualitativa na consolidação dos relatórios):</p>
+        <p>A <strong>Nota de cada Pilar</strong> é calculada pelo checklist do auditor em campo, com a fórmula abaixo (padronizada a partir de Out/2026; até Ago/2026, as notas por pilar foram atribuídas manualmente por avaliação qualitativa na consolidação dos relatórios):</p>
         <div class="formula-box">
           Nota = Itens Conformes / (Itens Conformes + Itens Não Conformes) * 100
         </div>
-        <p class="formula-note"><em>Nota: Itens marcados como "Não Avaliado" ou "N/A" são excluídos do divisor, garantindo que a empresa não seja prejudicada nem beneficiada por itens que não se aplicam à sua realidade. Quando um pilar não é avaliado em uma visita, mantém-se a nota da última visita em que ele foi avaliado. A <strong>Nota Global</strong> é a média aritmética simples dos três pilares.</em></p>
+        <p class="formula-note"><em>Nota: Itens marcados como "Não Avaliado" ou "N/A" são excluídos do divisor, garantindo que a empresa não seja prejudicada nem beneficiada por itens que não se aplicam à sua realidade. Pilar não avaliado mantém a nota da última visita em que foi avaliado. A <strong>Nota Global</strong> é a média aritmética simples dos três pilares.</em></p>
         <div class="help-badge-list" style="margin-top: 10px;">
           <div class="help-badge-item" style="border-color: #177542;">
             <div>
