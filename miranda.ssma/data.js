@@ -6,7 +6,7 @@ const AUDIT_DATA = [
     "responsavel": "Edivaldo Ferreira Goncalves",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Construção e Manutenção de Cercas",
-    "criticidade": "Regular",
+    "criticidade": "Moderado",
     "visitas": [
       {
         "dataAuditoria": "19/05/2026",
@@ -624,6 +624,83 @@ const AUDIT_DATA = [
             "status": "Pendente"
           }
         ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 20,
+          "comportamental": 100,
+          "global": 67
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "David utilizava óculos de segurança, botina de segurança e luvas durante o carregamento de palanques."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter o uso dos EPIs durante toda a atividade e verificar sua adequação ao carregamento e transporte.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
       }
     ]
   },
@@ -634,7 +711,7 @@ const AUDIT_DATA = [
     "responsavel": "Otávio Luiz / J.R. de Oliveira",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Silvicultura, Limpeza de Aceiros e Terraplenagem",
-    "criticidade": "Grave",
+    "criticidade": "Crítico",
     "visitas": [
       {
         "dataAuditoria": "12/05/2026",
@@ -1045,6 +1122,427 @@ const AUDIT_DATA = [
             "status": "Pendente"
           }
         ]
+      },
+      {
+        "dataAuditoria": "20/10/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 20,
+          "comportamental": 80,
+          "global": 53
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Concluir o reparo e verificar a condição segura da máquina antes de liberá-la.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 80,
+          "global": 47
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Bags jogados e espalhados pelo chão; máquina parada por defeito mecânico."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Recolher os bags e dar destinação adequada.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Concluir o reparo e verificar a condição segura da máquina antes de liberá-la.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "30/10/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 0,
+          "global": 20
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Bags vazios descartados na área de carregamento; local limpo e organizado nas demais condições."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Júnior sem abafador de ruído (usava botas e óculos); Matheus com EPIs completos."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Orientar Júnior e exigir o uso do abafador de ruído.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Recolher os bags e dar destinação adequada.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "10/11/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 0,
+          "global": 20
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Otávio sem óculos de segurança; Matheus com EPIs completos."
+            },
+            "comportamento_seguro": {
+              "status": "nao_conforme",
+              "desc": "Colaboradores permanecem embaixo da pá-carregadeira e dos bags durante o carregamento."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Eliminar a permanência de pessoas sob a pá-carregadeira e os bags; estabelecer e sinalizar zona de exclusão.",
+            "criticidade": "Crítico",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar e exigir óculos de segurança para Otávio.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Orientar Matheus e Otávio sobre riscos de prensamento, queda e deslocamento de carga.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 0,
+          "global": 20
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Otávio permanece sem óculos de segurança."
+            },
+            "comportamento_seguro": {
+              "status": "nao_conforme",
+              "desc": "Recorrência: colaboradores continuam embaixo da pá-carregadeira e dos bags durante o carregamento."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Eliminar a permanência de pessoas sob a pá-carregadeira e os bags; estabelecer e sinalizar zona de exclusão.",
+            "criticidade": "Crítico",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar e exigir óculos de segurança para Otávio.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Realizar nova inspeção e registrar evidências da regularização.",
+            "criticidade": "Moderado",
+            "prazo": "Próxima visita",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -1055,7 +1553,7 @@ const AUDIT_DATA = [
     "responsavel": "Gersy Gomes Ferreira Filho",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Construção Civil (Nova Sala de Reunião)",
-    "criticidade": "Regular",
+    "criticidade": "Moderado",
     "visitas": [
       {
         "dataAuditoria": "12/05/2026",
@@ -1518,6 +2016,107 @@ const AUDIT_DATA = [
             "status": "Em andamento"
           }
         ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 100,
+          "estrutural": 100,
+          "comportamental": 0,
+          "global": 67
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "André sem capacete, luvas e óculos de segurança; Márcio Santos Soares (diarista) sem botina e capacete, com óculos escuros no lugar de óculos de segurança."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Providenciar e exigir capacete, luvas e óculos de segurança para André antes de continuar a atividade.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar e exigir botina, capacete e óculos de segurança para Márcio Santos Soares (diarista).",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Orientação formal sobre obrigatoriedade do uso completo dos EPIs, incluindo diaristas.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Conferir os EPIs antes do início das atividades.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Manter fiscalização do uso correto dos EPIs e registrar reincidências.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -1528,7 +2127,7 @@ const AUDIT_DATA = [
     "responsavel": "Solange",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Cozinha Industrial e Refeitório",
-    "criticidade": "Regular",
+    "criticidade": "Grave",
     "visitas": [
       {
         "dataAuditoria": "01/01/2026",
@@ -2413,6 +3012,563 @@ const AUDIT_DATA = [
             "status": "Adequado"
           }
         ]
+      },
+      {
+        "dataAuditoria": "20/10/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Natália, Raquel, Elenice e Solange utilizando corretamente os EPIs informados."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter a fiscalização periódica do uso correto dos EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Solange, Raquel e Elenice utilizando os EPIs informados."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter a fiscalização periódica do uso correto dos EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "27/10/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Solange e Raquel com touca, avental, bota e máscara; Elenice com os EPIs informados na limpeza do salão."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter a fiscalização periódica do uso correto dos EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "30/10/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 0,
+          "global": 58
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Elenice lavando louças sem luvas; Solange e Raquel com os EPIs informados."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Reforçar a proteção das mãos (luvas) na lavagem de louças e orientar Elenice.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "10/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 0,
+          "global": 58
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Solange de chinelo e sem máscara; outra funcionária sem máscara; diarista sem conjunto completo informado."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Providenciar bota de segurança para Solange e impedir atividades de chinelo.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Disponibilizar máscaras descartáveis e orientar o uso.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Orientar toda a equipe (inclusive diaristas) sobre uso, conservação e substituição dos EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 100,
+          "global": 92
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Elenice, Solange e Natália (diarista) utilizando os EPIs."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter a fiscalização periódica do uso correto dos EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "16/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 85,
+          "comportamental": 0,
+          "global": 58
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Solange sem avental; Elenice sem luvas; Raquel com EPIs completos."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Orientar Solange e assegurar o uso do avental.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Orientar Elenice e assegurar o uso de luvas.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -2423,7 +3579,7 @@ const AUDIT_DATA = [
     "responsavel": "Mauro Honorato da Silva",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Manejo e Retirada Florestal de Madeira",
-    "criticidade": "Regular",
+    "criticidade": "Crítico",
     "visitas": [
       {
         "dataAuditoria": "01/01/2026",
@@ -3265,6 +4421,540 @@ const AUDIT_DATA = [
             "status": "Em andamento"
           }
         ]
+      },
+      {
+        "dataAuditoria": "20/10/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "nao_conforme",
+              "desc": "Colaborador informado sem registro."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Área sem sinalização (derrubada de árvores e máquinas), vazamento de óleo no veículo de transporte, galões/recipientes sem destinação e veículo parado na via."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Everaldo da Silva, Lucas Germano e José Santana utilizando os EPIs corretamente."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Corrigir o vazamento de óleo do veículo e destinar corretamente o resíduo.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Instalar sinalização da área de derrubada, máquinas e acessos.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Retirar os galões da área e dar destinação adequada.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Retirar o veículo da estrada ou sinalizá-lo e posicioná-lo em local seguro.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Verificar e regularizar a situação de registro do colaborador antes de continuar a atividade.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Everaldo, Lucas Germano e Maicon Henrique da Silva utilizando os EPIs no enfileiramento de madeiras (Talhão 16)."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter o uso dos EPIs e registrar desvios em inspeções futuras.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "27/10/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Área de Vivência 02 fixa: mato no entorno e ausência de mesa."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Sem água, lixeira, sabonete e papel-toalha."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Resíduos espalhados no talhão, veículo parado sem sinalização e galões apoiados diretamente no solo."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Lucas Germano e Maicon utilizando luvas, capacete e calça de motosserra."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água e disponibilizar papel higiênico, sabonete e papel-toalha no banheiro.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Sinalizar o veículo e a área de parada.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Armazenar os galões em local apropriado e com contenção.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Recolher os resíduos e providenciar destinação adequada.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Roçar a vegetação no entorno da Área de Vivência Fixa.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar mesa na Área de Vivência 02 fixa.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "10/11/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Mato ao redor da Área de Vivência Fixa; nenhum colaborador presente."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Sem água, papel higiênico, sabonete e papel-toalha."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água e disponibilizar papel higiênico, sabonete e papel-toalha no banheiro.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Roçar a vegetação no entorno da Área de Vivência Fixa.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Mato ao redor da Área de Vivência Fixa permanece."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Banheiro permanece sem água, papel higiênico, sabonete e papel-toalha."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água e disponibilizar papel higiênico, sabonete e papel-toalha no banheiro.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Roçar a vegetação no entorno da Área de Vivência Fixa.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "16/11/2026",
+        "scores": {
+          "documental": 0,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 33
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Mato ao redor da Área de Vivência Fixa permanece."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Banheiro permanece sem água, papel higiênico, sabonete e papel-toalha."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água e disponibilizar papel higiênico, sabonete e papel-toalha no banheiro.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Roçar a vegetação no entorno da Área de Vivência Fixa.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -3275,7 +4965,7 @@ const AUDIT_DATA = [
     "responsavel": "Michel Ferreira Gonçalves",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Construção e Manutenção de Cercas",
-    "criticidade": "Regular",
+    "criticidade": "Crítico",
     "visitas": [
       {
         "dataAuditoria": "01/01/2026",
@@ -3817,6 +5507,166 @@ const AUDIT_DATA = [
             "status": "Adequado"
           }
         ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 80,
+          "comportamental": 0,
+          "global": 53
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Amarildo com bota com perneira e óculos, sem luvas; EPIs de Michel não informados."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Disponibilizar luvas e orientar Amarildo antes de continuar as tarefas.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Registrar os EPIs utilizados por Michel na próxima inspeção.",
+            "criticidade": "Moderado",
+            "prazo": "Próxima visita",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "30/10/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 0,
+          "comportamental": 0,
+          "global": 27
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Talhão 239 sem estrada de acesso e com mata alta no trajeto até o colaborador."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Avaliar e providenciar rota de acesso segura ao Talhão 239.",
+            "criticidade": "Moderado",
+            "prazo": "Não definido",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -3827,7 +5677,7 @@ const AUDIT_DATA = [
     "responsavel": "Rogério Posso",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Silvicultura (Plantio e Tratamento de Mudas)",
-    "criticidade": "Regular",
+    "criticidade": "Crítico",
     "visitas": [
       {
         "dataAuditoria": "12/05/2026",
@@ -4533,6 +6383,350 @@ const AUDIT_DATA = [
             "status": "Adequado"
           }
         ]
+      },
+      {
+        "dataAuditoria": "20/10/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 80,
+          "comportamental": 100,
+          "global": 90
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "14 colaboradores informados como utilizando os EPIs."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Verificar e registrar limpeza, água potável, sanitários e lixeiras da área de vivência nas próximas inspeções.",
+            "criticidade": "Moderado",
+            "prazo": "Próxima visita",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "10/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 63
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Carreta de vivência sem água, com portas de armários quebradas e sem extintor de incêndio; limpa, organizada e sinalizada."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Banheiro sem papel higiênico."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água na área de vivência.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar extintor de incêndio adequado, acessível e sinalizado.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Repor papel higiênico no banheiro e criar rotina de verificação.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Reparar ou substituir as portas dos armários.",
+            "criticidade": "Moderado",
+            "prazo": "Não definido",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 63
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "nao_conforme",
+              "desc": "Pendências da vivência permanecem: sem água, armários quebrados e sem extintor."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Banheiro sem papel higiênico."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "26 colaboradores informados como utilizando os EPIs."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Restabelecer o abastecimento de água na área de vivência.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Providenciar extintor de incêndio.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Repor papel higiênico no banheiro e criar rotina de verificação.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Reparar ou substituir as portas dos armários.",
+            "criticidade": "Moderado",
+            "prazo": "Não definido",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "16/11/2026",
+        "scores": {
+          "documental": 90,
+          "estrutural": 0,
+          "comportamental": 0,
+          "global": 30
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "nao_conforme",
+              "desc": "Matheus sem protetor auditivo na atividade em eucalipto; equipe de irrigação com EPIs corretos."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Providenciar protetor auditivo e exigir o uso por Matheus antes de continuar a atividade.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
       }
     ]
   },
@@ -5197,6 +7391,474 @@ const AUDIT_DATA = [
             "status": "Em andamento"
           }
         ]
+      },
+      {
+        "dataAuditoria": "20/10/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 100,
+          "comportamental": 100,
+          "global": 93
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Área de vivência organizada."
+            },
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Banheiro com água, papel higiênico e lixeira."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Francisco e Elcio com EPIs de motosserra; Adeildo e Bruno com luvas, capacete, óculos e bota com perneira."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Manter o uso dos EPIs compatíveis com os riscos e a conferência antes do início dos trabalhos.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 60
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Lixo espalhado no talhão."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Cinco colaboradores utilizando os EPIs corretamente."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Recolher os resíduos do talhão e destiná-los corretamente.",
+            "criticidade": "Grave",
+            "prazo": "O mais breve possível",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Orientar a equipe sobre coleta e descarte correto de resíduos.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "30/10/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 60
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Registrar individualmente os EPIs de Bruno, Elcio e Everaldo nas próximas inspeções.",
+            "criticidade": "Moderado",
+            "prazo": "Próxima visita",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "10/11/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 60
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "nao_conforme",
+              "desc": "Área de Vivência Fixa sem papel higiênico (água e lixeira disponíveis)."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Francisco e Adeildo utilizando corretamente todos os EPIs."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Repor papel higiênico e estabelecer rotina de verificação dos materiais de higiene.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "13/11/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 60
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Realizar nova inspeção durante a execução dos trabalhos (colaboradores já haviam encerrado as atividades).",
+            "criticidade": "Moderado",
+            "prazo": "Próxima visita",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "16/11/2026",
+        "scores": {
+          "documental": 80,
+          "estrutural": 100,
+          "comportamental": 100,
+          "global": 93
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "conforme",
+              "desc": "Tenda com bancos e mesa no Talhão 72."
+            },
+            "banheiro": {
+              "status": "conforme",
+              "desc": "Banheiro móvel do setor 172 D em condição conforme."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Cinco colaboradores do Talhão 72 utilizando corretamente os EPIs."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Incluir a equipe terceirizada do setor 172 D nas verificações de EPIs.",
+            "criticidade": "Moderado",
+            "prazo": "Contínuo",
+            "status": "Adequado"
+          }
+        ]
       }
     ]
   },
@@ -5207,7 +7869,7 @@ const AUDIT_DATA = [
     "responsavel": "Luiz Carlos Gonçalves Guimenezes",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Corte e Processamento de Madeira",
-    "criticidade": "Regular",
+    "criticidade": "Moderado",
     "visitas": [
       {
         "dataAuditoria": "19/05/2026",
@@ -5669,7 +8331,7 @@ const AUDIT_DATA = [
     "responsavel": "Anderson Henrique Zacarin",
     "responsavelMiranda": "Cássia Francine Zacarim Lima",
     "ramo": "Agronegócio / Administrativo",
-    "criticidade": "Crítico",
+    "criticidade": "Grave",
     "visitas": [
       {
         "dataAuditoria": "28/05/2026",
@@ -6572,6 +9234,166 @@ const AUDIT_DATA = [
             "acao": "Regularizar documentação pendente nos setores: ASO, fichas EPI, treinamentos",
             "criticidade": "Grave",
             "prazo": "15 dias",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "22/10/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 70,
+          "global": 43
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Tambores de sal e sacos de bags espalhados pelos talhões (resíduos / aspecto ambiental)."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Retirar os tambores e sacos de bags espalhados pelos talhões e dar destinação adequada.",
+            "criticidade": "Grave",
+            "prazo": "Imediato",
+            "status": "Pendente"
+          },
+          {
+            "acao": "Registrar a data da retirada com fotos do local após a limpeza.",
+            "criticidade": "Moderado",
+            "prazo": "Após a correção",
+            "status": "Pendente"
+          }
+        ]
+      },
+      {
+        "dataAuditoria": "27/10/2026",
+        "scores": {
+          "documental": 60,
+          "estrutural": 0,
+          "comportamental": 100,
+          "global": 53
+        },
+        "checklist": {
+          "documental": {
+            "registro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "aso": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "pgr": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "treinamentos": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "fichas_epi": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "os": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "integracao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          },
+          "estrutural": {
+            "refeicao": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "banheiro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "epi_fornecimento": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            },
+            "seguranca_geral": {
+              "status": "nao_conforme",
+              "desc": "Bags espalhados na curva da torre de vigia."
+            }
+          },
+          "comportamento": {
+            "uso_epi": {
+              "status": "conforme",
+              "desc": "Marcos utilizando todos os EPIs na operação de subsolagem."
+            },
+            "comportamento_seguro": {
+              "status": "pendente",
+              "desc": "Não avaliado na visita."
+            }
+          }
+        },
+        "planoAcao": [
+          {
+            "acao": "Recolher os bags espalhados na curva da torre de vigia.",
+            "criticidade": "Moderado",
+            "prazo": "Imediato",
             "status": "Pendente"
           }
         ]
@@ -11111,6 +13933,173 @@ const AUDIT_DATA = [
         ],
         "id": "tip",
         "nome": "TIP"
+      },
+      {
+        "name": "Geral / Talhões",
+        "id": "geral_talhoes",
+        "nome": "Geral / Talhões",
+        "visitas": [
+          {
+            "dataAuditoria": "22/10/2026",
+            "scores": {
+              "documental": 60,
+              "estrutural": 0,
+              "comportamental": 70,
+              "global": 43
+            },
+            "checklist": {
+              "documental": {
+                "registro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "aso": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "pgr": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "treinamentos": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "fichas_epi": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "os": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "integracao": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                }
+              },
+              "estrutural": {
+                "refeicao": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "banheiro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "epi_fornecimento": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "seguranca_geral": {
+                  "status": "nao_conforme",
+                  "desc": "Tambores de sal e sacos de bags espalhados pelos talhões (resíduos / aspecto ambiental)."
+                }
+              },
+              "comportamento": {
+                "uso_epi": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "comportamento_seguro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                }
+              }
+            },
+            "planoAcao": [
+              {
+                "acao": "Retirar os tambores e sacos de bags espalhados pelos talhões e dar destinação adequada.",
+                "criticidade": "Grave",
+                "prazo": "Imediato",
+                "status": "Pendente"
+              },
+              {
+                "acao": "Registrar a data da retirada com fotos do local após a limpeza.",
+                "criticidade": "Moderado",
+                "prazo": "Após a correção",
+                "status": "Pendente"
+              }
+            ]
+          },
+          {
+            "dataAuditoria": "27/10/2026",
+            "scores": {
+              "documental": 60,
+              "estrutural": 0,
+              "comportamental": 100,
+              "global": 53
+            },
+            "checklist": {
+              "documental": {
+                "registro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "aso": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "pgr": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "treinamentos": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "fichas_epi": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "os": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "integracao": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                }
+              },
+              "estrutural": {
+                "refeicao": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "banheiro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "epi_fornecimento": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                },
+                "seguranca_geral": {
+                  "status": "nao_conforme",
+                  "desc": "Bags espalhados na curva da torre de vigia."
+                }
+              },
+              "comportamento": {
+                "uso_epi": {
+                  "status": "conforme",
+                  "desc": "Marcos utilizando todos os EPIs na operação de subsolagem."
+                },
+                "comportamento_seguro": {
+                  "status": "pendente",
+                  "desc": "Não avaliado na visita."
+                }
+              }
+            },
+            "planoAcao": [
+              {
+                "acao": "Recolher os bags espalhados na curva da torre de vigia.",
+                "criticidade": "Moderado",
+                "prazo": "Imediato",
+                "status": "Pendente"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

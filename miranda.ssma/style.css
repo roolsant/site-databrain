@@ -1819,3 +1819,42 @@ button, select {
   text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
 }
 
+
+/* Impressão: matriz de Plano de Ação deve caber na largura da página (todas as visitas visíveis) */
+@media print {
+  .action-plan-box > div {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+  .action-plan-box .action-table {
+    width: 100% !important;
+    table-layout: fixed !important;
+    font-size: 6.5pt !important;
+  }
+  .action-plan-box .action-table th,
+  .action-plan-box .action-table td {
+    padding: 3px 2px !important;
+  }
+  .action-plan-box .action-table td .badge-pill {
+    font-size: 4.3pt !important;
+    padding: 2px 3px !important;
+    letter-spacing: 0 !important;
+    white-space: normal !important;
+    word-break: keep-all !important;
+    overflow-wrap: normal !important;
+    display: inline-block;
+    line-height: 1.2;
+  }
+  .action-plan-box .action-table th:first-child,
+  .action-plan-box .action-table td:first-child {
+    width: 23%;
+    text-align: left;
+  }
+  .action-plan-box .action-table th:nth-child(2),
+  .action-plan-box .action-table td:nth-child(2) {
+    width: 6%;
+  }
+  .action-plan-box .action-table tr {
+    page-break-inside: avoid;
+  }
+}

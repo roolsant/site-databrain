@@ -531,11 +531,16 @@ function renderStrategicAnalysis() {
   const groupWidth = 700 / numCompanies;
 
   const evolutionList = CONTRACTORS.map(c => {
-    const prevV = getLatestVisitForMonth(c, prevMonthNum);
-    const currV = getLatestVisitForMonth(c, currMonthNum) || c.visitas[c.visitas.length - 1];
-    const prevScore = prevV ? prevV.scores.global : (c.visitas[0] ? c.visitas[0].scores.global : currV.scores.global);
-    const currScore = currV.scores.global;
-    const diff = currScore - prevScore;
+    const latestV = c.visitas[c.visitas.length - 1];
+    const prevStrict = getLatestVisitForMonth(c, prevMonthNum);
+    const currStrict = getLatestVisitForMonth(c, currMonthNum);
+    // Sem visita no mês anterior: usa a última visita de outro mês (identificada pelo mês), nunca a 1ª visita da empresa
+    const prevRef = prevStrict || (currStrict ? getLatestVisitOfPreviousMonth(c) : null);
+    const prevScore = prevRef ? prevRef.scores.global : null;
+    const currScore = currStrict ? currStrict.scores.global : null;
+    const diff = (prevScore !== null && currScore !== null) ? currScore - prevScore : null;
+    const prevNote = (prevRef && !prevStrict) ? monthFullNames[getMonthFromDate(prevRef.dataAuditoria) - 1].slice(0, 3).toLowerCase() : '';
+    const rankScore = latestV.scores.global;
     const visitsCount = c.visitas.length;
     return {
       c_obj: c,
@@ -544,25 +549,24 @@ function renderStrategicAnalysis() {
       prevScore,
       currScore,
       diff,
+      prevNote,
+      rankScore,
       visitsCount,
       criticidade: c.criticidade
     };
   }).sort((a, b) => {
-    if (b.currScore !== a.currScore) return b.currScore - a.currScore;
-    return b.diff - a.diff;
+    if (b.rankScore !== a.rankScore) return b.rankScore - a.rankScore;
+    return (b.diff || 0) - (a.diff || 0);
   });
 
   CONTRACTORS.forEach((c, idx) => {
-    const prevV = getLatestVisitForMonth(c, prevMonthNum);
-    const currV = getLatestVisitForMonth(c, currMonthNum) || c.visitas[c.visitas.length - 1];
-    
-    const prevScore = prevV ? prevV.scores.global : (c.visitas[0] ? c.visitas[0].scores.global : currV.scores.global);
-    const currScore = currV.scores.global;
-    const diff = currScore - prevScore;
+    const prevStrict = getLatestVisitForMonth(c, prevMonthNum);
+    const currStrict = getLatestVisitForMonth(c, currMonthNum);
+    const diff = (prevStrict && currStrict) ? currStrict.scores.global - prevStrict.scores.global : null;
 
     const monthlyData = [
-      { label: prevMonthName, score: prevScore, color: '#1b2c59' },
-      { label: currMonthName, score: currScore, color: '#177542' }
+      { label: prevMonthName, score: prevStrict ? prevStrict.scores.global : null, color: '#1b2c59' },
+      { label: currMonthName, score: currStrict ? currStrict.scores.global : null, color: '#177542' }
     ];
 
     const groupX = 70 + (idx * groupWidth);
@@ -570,12 +574,17 @@ function renderStrategicAnalysis() {
     // Add company label at the bottom
     let compName = c.name.split(' ')[0];
     barChartHtml += `<text x="${groupX + groupWidth/2}" y="220" class="chart-label-text" font-size="11px" text-anchor="middle" font-weight="bold">${compName}</text>`;
+    const missingMonths = monthlyData.filter(md => md.score === null).map(md => md.label.slice(0, 3));
+    if (missingMonths.length > 0) {
+      barChartHtml += `<text x="${groupX + groupWidth/2}" y="234" font-size="8px" fill="#999" text-anchor="middle">s/ visita ${missingMonths.join('/')}</text>`;
+    }
     
     const barW = Math.min(26, (groupWidth - 14) / 2);
     const totalBarsW = 2 * barW;
     const startBarX = groupX + (groupWidth - totalBarsW) / 2;
 
     monthlyData.forEach((md, m_idx) => {
+      if (md.score === null) return;
       const barH = Math.max(2, (md.score / 100) * 180);
       const barY = 200 - barH;
       const barX = startBarX + (m_idx * barW);
@@ -584,7 +593,7 @@ function renderStrategicAnalysis() {
       barChartHtml += `<rect x="${barX}" y="${barY}" width="${barW - 2}" height="${barH}" fill="${md.color}" rx="2" class="chart-rect" style="animation-delay: ${animDelay}s" />`;
       barChartHtml += `<text x="${barX + (barW-2)/2}" y="${barY - 6}" font-size="11px" font-weight="bold" fill="${md.color}" text-anchor="middle" class="chart-text-anim" style="animation-delay: ${animDelay + 0.3}s">${md.score}%</text>`;
       
-      if (m_idx === 1) {
+      if (m_idx === 1 && diff !== null) {
          let badgeColor = "#d4a359";
          let diffStr = `→ (0%)`;
          if (diff > 0) { badgeColor = "#177542"; diffStr = `↑ (+${diff}%)`; }
@@ -634,14 +643,16 @@ function renderStrategicAnalysis() {
   `;
 
   evolutionList.forEach((e, i) => {
-    let diffLabel = `<span style="color:#6b7280; font-weight:bold;">→ 0% (Estável)</span>`;
-    if (e.diff > 0) diffLabel = `<span style="color:#177542; font-weight:bold;">↑ +${e.diff}% (Evoluiu)</span>`;
-    else if (e.diff < 0) diffLabel = `<span style="color:#d9534f; font-weight:bold;">↓ ${e.diff}% (Atenção)</span>`;
+    const vsNote = e.prevNote ? ` vs ${e.prevNote}` : '';
+    let diffLabel = `<span style="color:#6b7280; font-weight:bold;">→ 0% (Estável${vsNote})</span>`;
+    if (e.diff === null) diffLabel = `<span style="color:#6b7280; font-weight:bold;">— Sem comparativo (sem visita no período)</span>`;
+    else if (e.diff > 0) diffLabel = `<span style="color:#177542; font-weight:bold;">↑ +${e.diff}% (Evoluiu${vsNote})</span>`;
+    else if (e.diff < 0) diffLabel = `<span style="color:#d9534f; font-weight:bold;">↓ ${e.diff}% (Atenção${vsNote})</span>`;
     
     let criticBadge = `<span class="badge-pill bg-critico">Crítico</span>`;
-    if (e.currScore >= 80) criticBadge = `<span class="badge-pill bg-ok">Regular</span>`;
-    else if (e.currScore >= 60) criticBadge = `<span class="badge-pill bg-moderado">Moderado</span>`;
-    else if (e.currScore >= 40) criticBadge = `<span class="badge-pill bg-grave">Grave</span>`;
+    if (e.rankScore >= 80) criticBadge = `<span class="badge-pill bg-ok">Regular</span>`;
+    else if (e.rankScore >= 60) criticBadge = `<span class="badge-pill bg-moderado">Moderado</span>`;
+    else if (e.rankScore >= 40) criticBadge = `<span class="badge-pill bg-grave">Grave</span>`;
 
     let medal = "";
     if (i === 0) medal = "🥇 ";
@@ -657,8 +668,8 @@ function renderStrategicAnalysis() {
           <strong>${e.name}</strong><br>
           <small class="text-muted">${e.razaoSocial}</small>
         </td>
-        <td style="text-align: center; font-weight: 600; color: #1b2c59;">${e.prevScore}%</td>
-        <td style="text-align: center; font-weight: bold; font-size: 15px; color: #177542;">${e.currScore}%</td>
+        <td style="text-align: center; font-weight: 600; color: #1b2c59;">${e.prevScore !== null ? e.prevScore + '%' + (e.prevNote ? ' <small>(' + e.prevNote + ')</small>' : '') : '—'}</td>
+        <td style="text-align: center; font-weight: bold; font-size: 15px; color: #177542;">${e.currScore !== null ? e.currScore + '%' : '—'}</td>
         <td style="text-align: center;">${diffLabel}</td>
         <td style="text-align: center;"><span class="badge-pill bg-ok">${e.visitsCount} Visitas Realizadas</span></td>
         <td style="text-align: center;">${criticBadge}</td>
@@ -1211,11 +1222,11 @@ function renderHelpPage() {
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
         </div>
         <h3>2. O Cálculo da Nota Global</h3>
-        <p>A <strong>Nota de cada Pilar</strong> é calculada rigorosamente com base no preenchimento do checklist pelo auditor em campo, utilizando a seguinte fórmula matemática para garantir total isenção:</p>
+        <p>A <strong>Nota de cada Pilar</strong> é calculada com base no preenchimento do checklist pelo auditor em campo, utilizando a seguinte fórmula matemática (aplicada de forma padronizada às visitas a partir de Out/2026; nas visitas anteriores (até Ago/2026), as notas por pilar foram atribuídas manualmente por avaliação qualitativa na consolidação dos relatórios):</p>
         <div class="formula-box">
           Nota = Itens Conformes / (Itens Conformes + Itens Não Conformes) * 100
         </div>
-        <p class="formula-note"><em>Nota: Itens marcados como "Não Avaliado" ou "N/A" são excluídos do divisor, garantindo que a empresa não seja prejudicada nem beneficiada por itens que não se aplicam à sua realidade. A <strong>Nota Global</strong> é a média aritmética simples dos três pilares.</em></p>
+        <p class="formula-note"><em>Nota: Itens marcados como "Não Avaliado" ou "N/A" são excluídos do divisor, garantindo que a empresa não seja prejudicada nem beneficiada por itens que não se aplicam à sua realidade. Quando um pilar não é avaliado em uma visita, mantém-se a nota da última visita em que ele foi avaliado. A <strong>Nota Global</strong> é a média aritmética simples dos três pilares.</em></p>
         <div class="help-badge-list" style="margin-top: 10px;">
           <div class="help-badge-item" style="border-color: #177542;">
             <div>
@@ -1254,9 +1265,9 @@ function renderHelpPage() {
         <ul style="color: #555; font-size: 14px; line-height: 1.6; padding-left: 20px; margin-bottom: 20px;">
           <li><strong>Fortaleza:</strong> O pilar (Doc, Est, Comp) com a maior pontuação na última visita.</li>
           <li><strong>Fraqueza:</strong> O pilar com a menor pontuação. É onde a empresa corre mais riscos e passivos trabalhistas.</li>
-          <li><strong>📉 Gap Identificado:</strong> Calculado como <code>(100% - Nota da Fraqueza)</code>. Ele representa o percentual "faltante" para a excelência e puxa automaticamente da auditoria os itens do <strong>Plano de Ação</strong> pendentes que justificam esse buraco normativo.</li>
+          <li><strong>📉 Gap Identificado:</strong> Calculado como <code>(100% - Nota da Fraqueza)</code>. Ele representa o percentual "faltante" para a excelência e exibe os itens do <strong>Plano de Ação</strong> ainda pendentes na última visita da empresa.</li>
         </ul>
-        <p style="font-size: 12px; color: #888; background: #f9f9f9; padding: 10px; border-radius: 6px;">Ex: Se a Fraqueza é Documental (20%), o Gap é de 80%. As pendências listadas abaixo refletirão o que falta entregar (ex: PPRA, ASOs vencidos) para fechar essa lacuna de 80%.</p>
+        <p style="font-size: 12px; color: #888; background: #f9f9f9; padding: 10px; border-radius: 6px;">Ex: Se a Fraqueza é Documental (20%), o Gap é de 80%. As pendências listadas abaixo mostram as ações em aberto na última visita (ex: PGR, ASOs vencidos), que devem ser resolvidas para reduzir essa lacuna.</p>
       </div>
 
       <!-- Card 4: Funcionalidades do Painel -->
@@ -1273,7 +1284,7 @@ function renderHelpPage() {
           </div>
           <div>
             <strong style="color: #1b2c59; display: block; margin-bottom: 4px;">Análise Estratégica</strong>
-            <span style="font-size: 13px; color: #666;">Foco em "Evolução". Gráficos que comparam a 1ª, 2ª, 3ª visitas e rankings de melhora, além do Raio-X de Gaps do Plano de Ação.</span>
+            <span style="font-size: 13px; color: #666;">Foco em "Evolução". Compara a última visita de outubro com a última visita de novembro de cada empresa (indicando quando não houve visita no período), além do ranking e do Raio-X de Gaps do Plano de Ação.</span>
           </div>
           <div>
             <strong style="color: #1b2c59; display: block; margin-bottom: 4px;">Análise por Empresa</strong>
